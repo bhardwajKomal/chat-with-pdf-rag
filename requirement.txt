@@ -1,0 +1,11 @@
+uvicorn
+python-multipart
+langchain
+langchain-community
+langchain_groq
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+langchain-chroma
+pypdf
+fastapi
